@@ -22,10 +22,26 @@ I'm Anjali, a developer who enjoys turning everyday problems into working applic
 
 ## 🛠️ Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,git,github" alt="Java, HTML, CSS, JavaScript, Git, GitHub" />
-</p>
+**Languages**
 
+<img src="https://skillicons.dev/icons?i=java,html,css,js" alt="Java, HTML, CSS, JavaScript" />
+
+**Framework and Build Tool**
+
+<img src="https://skillicons.dev/icons?i=spring,maven" alt="Spring Boot, Maven" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="PostgreSQL, MongoDB" />
+
+**DevOps and Monitoring**
+
+<img src="https://skillicons.dev/icons?i=docker,prometheus,grafana" alt="Docker, Prometheus, Grafana" />
+
+**Tools and API Testing**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman" alt="Git, GitHub, Postman" />
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
 ## 🚀 Featured Projects
 
 | Project | About | Tech |
