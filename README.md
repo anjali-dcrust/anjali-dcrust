@@ -8,13 +8,17 @@
 
 ## 🌸 About Me
 
--I'm Anjali, a developer who enjoys turning everyday problems into working applications. I mainly build with Java, and I'm growing my skills one project at a time.
+I'm Anjali, a developer who enjoys turning everyday problems into working applications. I mainly build with **Java**, and I'm growing my skills one project at a time.
 
--🎓 Student at DCRUST, Murthal
--☕ I enjoy building projects with Java and object-oriented programming
--🌱 Currently learning Data Structures and Spring Boot
--💡 Interested in backend development and solving real-life problems
--🎯 Looking for internships and collaboration
+- 🎓 Student at **DCRUST, Murthal**
+
+- ☕ I enjoy building projects with **Java** and object-oriented programming
+
+- 🌱 Currently learning **Data Structures and Spring Boot**
+
+- 💡 Interested in **backend development** and solving real-life problems
+
+- 🎯 Looking for internships and collaboration
 
 ## 🛠️ Tech Stack
 
@@ -32,8 +36,11 @@
 | [🔗 URL Shortener](https://github.com/anjali-dcrust/url-shortener) | Turns long links into short ones | HTML |
 
 ##🎯 My Goals
+
 -Strengthen my problem-solving with Data Structures and Algorithms
+
 -Build complete applications with Spring Boot and databases
+
 -Contribute to open-source projects
 
 ## 📫 Connect With Me
